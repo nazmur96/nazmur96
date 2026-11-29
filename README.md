@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/nazmur96/nazmur96/blob/master/REPOSITORIES.md"><strong>Explore my work</strong></a> ·
-  <a href="https://github.com/nazmur96/codex-k8s-projects">Hands-on labs</a> ·
+  <a href="https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md">131-project catalog</a> ·
   <a href="https://github.com/nazmur96/devsecops-template">DevSecOps guide</a> ·
   <a href="https://www.linkedin.com/in/nazmur96/">LinkedIn</a> ·
   <a href="https://dev.to/nazmur96">Writing</a>
@@ -18,13 +18,25 @@ My work spans AWS infrastructure, Kubernetes, secure delivery, and tools that ma
 
 | If you're interested in… | Take a look at… |
 | :--- | :--- |
-| **Infrastructure I have practised building** | [Kubernetes & AWS labs](https://github.com/nazmur96/codex-k8s-projects) — Terraform, EKS, networking, verification evidence and cleanup records. |
+| **My DevOps learning library** | [131-project catalog](https://github.com/nazmur96/codex-k8s-projects) — five tracks, direct links to published labs, and clear “Coming soon” entries. |
 | **How I approach a complete platform** | [DevSecOps template](https://github.com/nazmur96/devsecops-template) — a phased EKS learning guide with decisions, security controls and proof drills. |
 | **Software I'm building** | [Bastion](https://github.com/nazmur96/bastion) — a DevOps workbench for project workspaces, infrastructure recipes, delivery and operations. |
 
 ## Selected work
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/NixOS">My Declarative Workstation</a></h3>
+      <p>My PC's configuration managed in Git: NixOS flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's NixOS configuration.</p>
+      <p><sub>NixOS · Infrastructure as Code · Reproducible environments</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/homelab">Declarative Homelab</a></h3>
+      <p>Management services defined in Git: Compose stacks, Authentik identity blueprints, access routing, backups and recovery notes.</p>
+      <p><sub>Docker Compose · Authentik · Self-hosting</sub></p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/nazmur96/git-promotion-ladder">Git Promotion Ladder</a></h3>
@@ -44,22 +56,22 @@ My work spans AWS infrastructure, Kubernetes, secure delivery, and tools that ma
       <p><sub>MCP · Graphiti · FalkorDB · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nazmur96/NixOS">My Declarative Workstation</a></h3>
-      <p>My PC's configuration managed in Git: NixOS flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's NixOS configuration.</p>
-      <p><sub>NixOS · Infrastructure as Code · Reproducible environments</sub></p>
+      <h3><a href="https://github.com/nazmur96/workstation-architecture">Workstation & Homelab Architecture</a></h3>
+      <p>The design behind my Git-managed machine: layer ownership, reproducible development environments, infrastructure plans and recovery.</p>
+      <p><sub>Architecture · NixOS · Platform engineering</sub></p>
     </td>
   </tr>
 </table>
 
 ## A growing DevOps learning library
 
-I'm preparing a **130+ mini-project learning guide**, organised around five tracks:
+My **131-project DevOps / SRE catalog** is organised around five tracks:
 
 **Foundations → Linux & EC2 → Kubernetes & EKS → Managed containers & serverless → Operations**
 
-Each project has one learning objective and follows **Learn → Build → Prove**, with failure drills and cleanup. The guide is being prepared; this is a roadmap, not a claim that every project is complete.
+Each project has one learning objective and follows **Learn → Build → Prove**, with failure drills and cleanup. **3 lab write-ups are available, 1 is in progress, and 127 implementations are coming soon.** Existing labs now use the catalog's track-prefixed IDs.
 
-While it takes shape, explore the [existing labs](https://github.com/nazmur96/codex-k8s-projects), [Linux learning journal](https://github.com/nazmur96/devops-learning-journal), and [authentication reference](https://github.com/nazmur96/devops-sre-authentication).
+[**Browse the full catalog →**](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) · [Full learning guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md) · [Linux learning journal](https://github.com/nazmur96/devops-learning-journal) · [Authentication reference](https://github.com/nazmur96/devops-sre-authentication)
 
 ## Tools I work with
 

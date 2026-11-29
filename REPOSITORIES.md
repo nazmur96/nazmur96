@@ -8,7 +8,7 @@ A curated directory of my public work. Start with the learning resources for exp
 
 | Repository | What you'll find |
 | :--- | :--- |
-| [codex-k8s-projects](https://github.com/nazmur96/codex-k8s-projects) | AWS and Kubernetes labs with Terraform, explanations, proof records and cleanup. |
+| [codex-k8s-projects](https://github.com/nazmur96/codex-k8s-projects) | The 131-project DevOps/SRE catalog: five tracks, published labs linked directly, and future implementations marked “Coming soon.” |
 | [devsecops-template](https://github.com/nazmur96/devsecops-template) | A phased guide for taking an application through a secure EKS platform lifecycle. |
 | [devops-learning-journal](https://github.com/nazmur96/devops-learning-journal) | Concept-focused Linux, networking, storage, automation and operations exercises. |
 | [eks-https-tls-labs](https://github.com/nazmur96/eks-https-tls-labs) | HTTPS on EKS, certificate management and focused failure drills. |
@@ -16,7 +16,15 @@ A curated directory of my public work. Start with the learning resources for exp
 | [git-promotion-ladder](https://github.com/nazmur96/git-promotion-ladder) | A worked example of gated delivery across development, staging and production. |
 | [helpdesk-lite-lab-claude](https://github.com/nazmur96/helpdesk-lite-lab-claude) | A small Python CLI for practising Git branches, pull requests and Actions. |
 
-**Coming next:** a broader mini-project guide covering foundations, Linux/EC2, Kubernetes/EKS, managed containers/serverless, and operations. Its final location and project count will be confirmed when the guide is uploaded.
+Browse the [full catalog](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) or read the [Learn / Build / Prove guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md). Three lab write-ups are available, one is in progress, and 127 implementations are coming soon.
+
+## Declarative workstation & homelab
+
+| Repository | What you'll find |
+| :--- | :--- |
+| [NixOS](https://github.com/nazmur96/NixOS) | My version-controlled declarative workstation: flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's configuration. |
+| [workstation-architecture](https://github.com/nazmur96/workstation-architecture) | The architecture guide, layer ownership, environment design, infrastructure plan and recovery notes. |
+| [homelab](https://github.com/nazmur96/homelab) | My management services as code: Compose, Authentik blueprints, access routing, backups and recovery. |
 
 ## Developer tools & automation
 
@@ -43,7 +51,6 @@ These repositories are forks. Their original authors and upstream projects remai
 
 | Fork | Why it's here |
 | :--- | :--- |
-| [NixOS](https://github.com/nazmur96/NixOS) | My version-controlled declarative workstation: flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's configuration. |
 | [podinfo](https://github.com/nazmur96/podinfo) | A small application for platform and Kubernetes practice. |
 | [orca](https://github.com/nazmur96/orca) | Exploring development workflows with AI coding agents. |
 | [open-telemetry-project](https://github.com/nazmur96/open-telemetry-project) | Exploring a distributed application's telemetry. |

@@ -1,6 +1,6 @@
-# Structure for the upcoming DevOps learning guide
+# Structure of the DevOps learning library
 
-This is the preparation plan for organising the upcoming guide, not the guide itself. The current source catalog has **131 mini projects**; the full upload may change that count. The profile uses **130+** so it can grow without repeated cosmetic edits.
+The [131-project catalog](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) is now published in the existing learning repository. Three lab write-ups are available, one is in progress, and 127 implementations are coming soon. The [full guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md) preserves the uploaded Learn / Build / Prove objectives.
 
 ## One entry point, five tracks
 
@@ -16,20 +16,25 @@ Keep the profile short. Link to one guide index, which then links to projects an
 
 Preserve these source IDs when new projects are added. Existing labs can have older catalog numbers: map them explicitly by title and evidence instead of renumbering them silently.
 
-## Suggested layout in the guide's eventual home
+## Current layout
+
+The existing repository URL, code folders and Terraform roots are preserved.
 
 ```text
 README.md                         Short introduction and track links
-CATALOG.md                        Searchable project index and status
-foundations/F-01-short-title/     One folder per independent exercise
-linux-ec2/VM-01-short-title/
-kubernetes-eks/K8S-01-short-title/
-serverless/SL-01-short-title/
-operations/OPS-01-short-title/
-templates/project-readme.md       Shared format for future exercises
+CATALOG.md                        Generated 131-project index and status
+docs/PROJECT-GUIDE.md             Full uploaded project guide
+docs/CATALOG-NUMBERING.md         Current IDs mapped to historical numbers
+docs/LEGACY-LAB-INDEX.md          Earlier checkpoints preserved
+catalog/progress.json            Published lab links and dated evidence
+scripts/generate-catalog.mjs     Generates the catalog from guide + progress
+docs/01-…04-*/                   Existing lab write-ups; paths preserved
+terraform/, kubernetes/, labs/   Existing implementations; paths preserved
 ```
 
-Decide the guide's home after reviewing the full upload. Reuse existing project repositories through links; avoid moving working code or copying the DevSecOps template into every lab. The full phased EKS template stays a separate resource for complete platform projects.
+The four existing labs now map to **F-14**, **F-20**, **F-21** and **K8S-16**. Historical text remains identifiable through current-ID notices and the numbering map. No Terraform root or backend path was moved.
+
+Add new projects using stable IDs. Update the source guide and progress records, regenerate the catalog inside the development environment, and update the root README and profile counts when they change. The full phased EKS template remains a separate resource for complete platform projects.
 
 ## A useful project index
 
@@ -57,16 +62,16 @@ Use absolute GitHub Markdown links. Keep credentials, state, saved plans, kubeco
 
 Use concise descriptions and a small number of accurate topics. Useful shared topics include `devops`, `learning-resources`, `hands-on-labs`, `aws`, `terraform`, `kubernetes`, `linux` and `sre`; apply only those that describe a repository's actual contents.
 
-Suggested profile pins today:
+Suggested profile pins:
 
-1. `bastion` — software project.
-2. `codex-k8s-projects` — practical implementation and evidence.
-3. `devsecops-template` — complete platform learning path.
-4. `git-promotion-ladder` — delivery workflow and gates.
-5. `eks-https-tls-labs` — focused technical explanation.
-6. `NixOS` — my version-controlled declarative workstation, built on Sly-Harvey's configuration.
+1. `NixOS` — my version-controlled declarative workstation, built on Sly-Harvey's configuration.
+2. `homelab` — management services, identity blueprints, access routing and recovery.
+3. `workstation-architecture` — the workstation and homelab design guide.
+4. `codex-k8s-projects` — the 131-project catalog and published lab records.
+5. `devsecops-template` — complete platform learning path.
+6. `bastion` — software project.
 
-When the full guide is published, give its index one of these six positions. Select that replacement based on the work you want visitors to see first.
+These are recommendations, not a record of applied pins. GitHub's available API does not provide a profile-pin mutation; use **Customize your pins** on the profile. The three systems repositories are featured directly in the profile README.
 
 ## Design references
 
