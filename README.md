@@ -1,152 +1,77 @@
-<body bgcolor="#0A0F1A">
-<div align="center" style="background: #0A0F1A; padding: 0; margin: 0;">
-
-<!-- FULL WIDTH DARK HEADER -->
-<div style="background: linear-gradient(135deg, #0A0F1A 0%, #1A0F2A 50%, #0A0F1A 100%); width: 100%; padding: 50px 0; margin: -8px -8px 0 -8px;">
-  
-  <div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=500&color=2C9F6F&center=true&vCenter=true&width=500&lines=Hi+there!+👋;I'm+Nazmur;Welcome+to+my+GitHub!" alt="Typing SVG" />
-  </div>
-
-  <p align="center">
-    <img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" alt="Moving Robot" width="100%" />
-  </p>
-
-</div>
-
-<!-- DARK BACKGROUND FOR ENTIRE CONTENT -->
-<div style="background: #0A0F1A; padding: 20px; color: #ffffff;">
-
-## 👨‍💻 About Me
-
-<span style="color: #ffffff;">I'm a Junior Linux Administrator on a mission to break into DevOps, Cloud, and Generative AI!</span>
-
-- 🔭 I’m currently working on **Kubernetes homelab & AI agents**
-- 🌱 I’m currently learning **DevOps, Cloud, and Generative AI**
-- 👯 I’m looking to collaborate on **open source AI & infrastructure projects**
-- 💬 Ask me about **Linux, Python, Kubernetes, and RAG**
-- 📫 How to reach me: **nazmurrakib1996@gmail.com**
-- ⚡ Fun fact: **I love automating everything and building AI agents**
-
-
-## 🛠️ Tech Stack
-
-[![Python](https://img.shields.io/badge/-Python-black?style=flat-square&logo=python)](https://github.com/nazmur96/url-shortener/blob/main/app/main.py)
-[![Docker](https://img.shields.io/badge/-Docker-black?style=flat-square&logo=docker)](https://github.com/nazmur96/url-shortener/blob/main/Dockerfile)
-[![Kubernetes](https://img.shields.io/badge/-Kubernetes-black?style=flat-square&logo=kubernetes)](https://github.com/nazmur96/url-shortener/tree/main/k8s)
-[![Terraform](https://img.shields.io/badge/-Terraform-black?style=flat-square&logo=terraform)](https://github.com/nazmur96/url-shortener/tree/main/terraform)
-[![AWS](https://img.shields.io/badge/-AWS-black?style=flat-square&logo=amazon-aws)](https://github.com/nazmur96/url-shortener/blob/main/terraform/main.tf)
-[![Linux](https://img.shields.io/badge/-Linux-black?style=flat-square&logo=linux)](https://github.com/nazmur96/url-shortener#local-test)
-[![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)](https://github.com/nazmur96/url-shortener/commits/main)
-[![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat-square&logo=github)](https://github.com/nazmur96/url-shortener/actions)
-
-## 📊 GitHub Stats
-<div align="center">
-  <img height="180em" src="https://img.shields.io/badge/Python-60%25-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img height="180em" src="https://img.shields.io/badge/Bash-20%25-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-</div>
-
-## 🔥 Streak Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nazmur96&theme=radical" />
-</div>
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nazmur96&theme=react-dark&bg_color=0A0F1A&color=4c8dae&line=2c9f6f&point=ffffff&area=true&hide_border=true" />
-</div>
-
-## ⚔️ Epic Dev Battles Arena
-
-*Your commits = Your combat power! Challenge anyone on GitHub to a retro-style battle!*
-
-<div align="center">
-  <table border="0" cellspacing="0" cellpadding="10">
-    <tr>
-      <td align="center" bgcolor="#1A0F2A">
-        <a href="https://epicdevbattlesofhistory.com?player=nazmur96">
-          <img src="https://img.shields.io/badge/🎮_ENTER_THE_ARENA-ff4757?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=2c3e50" />
-        </a>
-        <br>
-        <sub><span style="color:#ffffff;"><b>Your Battle Stats:</b></span></sub>
-        <br>
-        <sub><span style="color:#ffffff;">⚡ Activity Power: <b>LOADING...</b></span></sub>
-        <br>
-        <sub><span style="color:#ffffff;">🏆 Streak Level: <b>READY</b></span></sub>
-      </td>
-      <td align="center" bgcolor="#1A0F2A">
-        <a href="https://epicdevbattlesofhistory.com/challenge">
-          <img src="https://img.shields.io/badge/🤺_CHALLENGE_FRIENDS-4c9aff?style=for-the-badge&logo=github&logoColor=white&labelColor=2c3e50" />
-        </a>
-        <br>
-        <sub><span style="color:#ffffff;">Find opponents by GitHub username</span></sub>
-        <br>
-        <sub><span style="color:#ffffff;">🎯 Any user. Any time.</span></sub>
-      </td>
-      <td align="center" bgcolor="#1A0F2A">
-        <a href="https://epicdevbattlesofhistory.com/leaderboard">
-          <img src="https://img.shields.io/badge/🏆_GLOBAL_RANKINGS-f1c40f?style=for-the-badge&logo=trophy&logoColor=white&labelColor=2c3e50" />
-        </a>
-        <br>
-        <sub><span style="color:#ffffff;">Top 100 GitHub Warriors</span></sub>
-        <br>
-        <sub><span style="color:#ffffff;">⬆️ Climb the leaderboard</span></sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-## 🚀 Featured Project
-
-### [URL Shortener Platform](https://github.com/nazmur96/url-shortener-platform) ⭐
-
-A **complete microservices-based URL shortener** built with FastAPI. This production-ready platform includes:
-
-| Component | Technology | Purpose |
-|-----------|------------|---------|
-| API Gateway | FastAPI | Entry point and routing |
-| Auth Service | JWT + OAuth2 | User authentication |
-| Core Service | FastAPI | URL shortening logic |
-| Rate Limiter | Redis | Request throttling (100 req/min) |
-| Chat Server | WebSockets | Real-time updates |
-| Worker | Celery | Background job processing |
-
-**Infrastructure:** Docker, Kubernetes, Terraform, AWS
-
-[🔗 View the complete platform →](https://github.com/nazmur96/url-shortener-platform)
-## 📫 Connect With Me
-
 <p align="center">
-  <a href="https://twitter.com/nazmur96">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/nazmur96">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://dev.to/nazmur96">
-    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" />
-  </a>
-  <a href="mailto:nazmurrakib1996@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://raw.githubusercontent.com/nazmur96/nazmur96/master/assets/profile-header.svg" alt="Nazmur Rakib — Linux, cloud and platform engineering. Learn. Build. Break. Prove." width="100%" />
 </p>
 
----
+<p align="center">
+  <a href="https://github.com/nazmur96/nazmur96/blob/master/REPOSITORIES.md"><strong>Explore my work</strong></a> ·
+  <a href="https://github.com/nazmur96/codex-k8s-projects">Hands-on labs</a> ·
+  <a href="https://github.com/nazmur96/devsecops-template">DevSecOps guide</a> ·
+  <a href="https://www.linkedin.com/in/nazmur96/">LinkedIn</a> ·
+  <a href="https://dev.to/nazmur96">Writing</a>
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nazmur96&style=for-the-badge&color=2c9f6f" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/nazmur96?style=for-the-badge&logo=github&color=2c9f6f" alt="Followers" />
-</div>
+I'm **Nazmur**, a junior Linux administrator building my skills in **DevOps, cloud and platform engineering**. I learn by building small systems, breaking them deliberately, and documenting what the results actually prove.
 
-<div align="center">
-  <span style="color:#ffffff;">⭐️ If you like my profile, consider giving it a star! ⭐️</span>
-</div>
+My work spans AWS infrastructure, Kubernetes, secure delivery, and tools that make working with AI coding agents more practical.
 
-<div align="center">
-  <span style="color:#2C9F6F;">💻 "From servers to agents — building the future, one line of code at a time." 💻</span>
-</div>
+## Start here
 
-</div>
-</div>
+| If you're interested in… | Take a look at… |
+| :--- | :--- |
+| **Infrastructure I have practised building** | [Kubernetes & AWS labs](https://github.com/nazmur96/codex-k8s-projects) — Terraform, EKS, networking, verification evidence and cleanup records. |
+| **How I approach a complete platform** | [DevSecOps template](https://github.com/nazmur96/devsecops-template) — a phased EKS learning guide with decisions, security controls and proof drills. |
+| **Software I'm building** | [Bastion](https://github.com/nazmur96/bastion) — a DevOps workbench for project workspaces, infrastructure recipes, delivery and operations. |
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/git-promotion-ladder">Git Promotion Ladder</a></h3>
+      <p>Follow code from development to production through environment gates, approvals and documented mistakes.</p>
+      <p><sub>Git · GitHub Actions · CI/CD</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/eks-https-tls-labs">HTTPS & TLS on EKS</a></h3>
+      <p>A plain-English guide and focused labs for load balancers, certificates, encryption and renewal failures.</p>
+      <p><sub>AWS · Kubernetes · TLS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/agent-brain">Agent Brain</a></h3>
+      <p>Shared, persistent memory for coding assistants, backed by a knowledge graph and exposed over MCP.</p>
+      <p><sub>MCP · Graphiti · FalkorDB · Docker</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nazmur96/syndicate">Syndicate</a></h3>
+      <p>Cross-post repository Markdown to dev.to and LinkedIn, with a deliberate approval step before publication.</p>
+      <p><sub>Automation · GitHub Actions · Markdown</sub></p>
+    </td>
+  </tr>
+</table>
+
+## A growing DevOps learning library
+
+I'm preparing a **130+ mini-project learning guide**, organised around five tracks:
+
+**Foundations → Linux & EC2 → Kubernetes & EKS → Managed containers & serverless → Operations**
+
+Each project has one learning objective and follows **Learn → Build → Prove**, with failure drills and cleanup. The guide is being prepared; this is a roadmap, not a claim that every project is complete.
+
+While it takes shape, explore the [existing labs](https://github.com/nazmur96/codex-k8s-projects), [Linux learning journal](https://github.com/nazmur96/devops-learning-journal), and [authentication reference](https://github.com/nazmur96/devops-sre-authentication).
+
+## Tools I work with
+
+| Area | Tools |
+| :--- | :--- |
+| Systems & environments | Linux, NixOS, Docker, DevPod, mise |
+| Cloud & infrastructure | AWS, Terraform, Kubernetes, Helm |
+| Delivery & security | GitHub Actions, Argo CD, SOPS, age |
+| Scripting & agent tooling | Python, Bash, MCP |
+
+<p align="center">
+  <a href="mailto:nazmurrakib1996@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/nazmur96/">LinkedIn</a> ·
+  <a href="https://dev.to/nazmur96">dev.to</a>
+</p>

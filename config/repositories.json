@@ -1,0 +1,17 @@
+[
+  {"name":"nazmur96","description":"Linux, cloud and platform engineering — hands-on labs, learning guides and developer tools.","topics":["github-profile","devops","platform-engineering","learning-in-public"]},
+  {"name":"bastion","description":"A DevOps workbench for project workspaces, infrastructure recipes, delivery verification and operations.","topics":["devops","developer-tools","platform-engineering","kubernetes","terraform","ai-agents"]},
+  {"name":"codex-k8s-projects","description":"Hands-on AWS and Kubernetes labs with Terraform, beginner guides, verification evidence and cleanup records.","topics":["devops","hands-on-labs","learning-resources","aws","eks","kubernetes","terraform"]},
+  {"name":"devsecops-template","description":"A phased DevSecOps learning guide for AWS EKS: infrastructure, secure CI/CD, GitOps, operations and proof drills.","topics":["devsecops","learning-resources","aws","eks","terraform","github-actions","argocd","gitops"]},
+  {"name":"devops-learning-journal","description":"Concept-focused Linux and DevOps exercises covering networking, storage, automation, security and operations.","topics":["devops","linux","learning-resources","networking","automation","system-administration"]},
+  {"name":"eks-https-tls-labs","description":"HTTPS on EKS explained simply, with hands-on labs for load balancers, certificates, mTLS and renewal failures.","topics":["aws","eks","kubernetes","tls","mtls","cert-manager","hands-on-labs","learning-resources"]},
+  {"name":"devops-sre-authentication","description":"DevOps and SRE authentication reference, troubleshooting playbook and drills for identity, tokens, TLS and secrets.","topics":["devops","sre","authentication","security","iam","tls","learning-resources"]},
+  {"name":"git-promotion-ladder","description":"A worked CI/CD lab: move code through dev, staging and production with GitHub Actions, approval gates and documented mistakes.","topics":["devops","ci-cd","git","github-actions","deployment","learning-resources"]},
+  {"name":"agent-brain","description":"Shared persistent memory for AI coding agents, using Graphiti, FalkorDB and MCP in a local container.","topics":["ai-agents","mcp","knowledge-graph","graphiti","falkordb","docker","developer-tools"]},
+  {"name":"agent-bridge","description":"Shared context and cross-agent replies for Claude Code and Cursor, connected through hooks.","topics":["ai-agents","claude-code","cursor","developer-tools","automation"]},
+  {"name":"syndicate","description":"Cross-post repository Markdown to dev.to and LinkedIn using GitHub Actions, with an explicit publication gate.","topics":["github-actions","automation","markdown","devto","linkedin","cross-posting"]},
+  {"name":"scribe","description":"Turn video and podcast links into searchable text with a small self-hosted service.","topics":["transcription","self-hosted","developer-tools"]},
+  {"name":"helpdesk-lite-lab-claude","description":"A minimal Python support-ticket CLI for practising Git branching, pull requests and GitHub Actions.","topics":["python","git","github-actions","hands-on-labs","learning-resources"]},
+  {"name":"linux-production-server","description":"A Linux server learning project with k3s deployment practice.","topics":["linux","k3s","devops","learning-resources"]},
+  {"name":"url-shortener-platform","description":"A microservices URL shortener learning project using FastAPI, Docker, Kubernetes and Terraform.","topics":["fastapi","microservices","docker","kubernetes","terraform","learning-resources"]}
+]
