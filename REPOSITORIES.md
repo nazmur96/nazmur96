@@ -8,7 +8,7 @@ A curated directory of my public work. Start with the learning resources for exp
 
 | Repository | What you'll find |
 | :--- | :--- |
-| [codex-k8s-projects](https://github.com/nazmur96/codex-k8s-projects) | The 131-project DevOps/SRE catalog: five tracks, published labs linked directly, and future implementations marked “Coming soon.” |
+| [devops-sre-projects](https://github.com/nazmur96/devops-sre-projects) | The 131-project DevOps/SRE catalog: five tracks, published labs linked directly, and future implementations marked “Coming soon.” |
 | [devsecops-template](https://github.com/nazmur96/devsecops-template) | A phased guide for taking an application through a secure EKS platform lifecycle. |
 | [devops-learning-journal](https://github.com/nazmur96/devops-learning-journal) | Concept-focused Linux, networking, storage, automation and operations exercises. |
 | [eks-https-tls-labs](https://github.com/nazmur96/eks-https-tls-labs) | HTTPS on EKS, certificate management and focused failure drills. |
@@ -16,7 +16,7 @@ A curated directory of my public work. Start with the learning resources for exp
 | [git-promotion-ladder](https://github.com/nazmur96/git-promotion-ladder) | A worked example of gated delivery across development, staging and production. |
 | [helpdesk-lite-lab-claude](https://github.com/nazmur96/helpdesk-lite-lab-claude) | A small Python CLI for practising Git branches, pull requests and Actions. |
 
-Browse the [full catalog](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) or read the [Learn / Build / Prove guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md). Three lab write-ups are available, one is in progress, and 127 implementations are coming soon.
+Browse the [full catalog](https://github.com/nazmur96/devops-sre-projects/blob/main/CATALOG.md) or read the [Learn / Build / Prove guide](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/PROJECT-GUIDE.md). Three lab write-ups are available, one is in progress, and 127 implementations are coming soon.
 
 ## Declarative workstation & homelab
 

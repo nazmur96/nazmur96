@@ -1,6 +1,6 @@
 # Structure of the DevOps learning library
 
-The [131-project catalog](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) is now published in the existing learning repository. Three lab write-ups are available, one is in progress, and 127 implementations are coming soon. The [full guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md) preserves the uploaded Learn / Build / Prove objectives.
+The [131-project catalog](https://github.com/nazmur96/devops-sre-projects/blob/main/CATALOG.md) is now published in the existing learning repository. Three lab write-ups are available, one is in progress, and 127 implementations are coming soon. The [full guide](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/PROJECT-GUIDE.md) preserves the uploaded Learn / Build / Prove objectives.
 
 ## One entry point, five tracks
 
@@ -18,7 +18,7 @@ Preserve these source IDs when new projects are added. Existing labs can have ol
 
 ## Current layout
 
-The existing repository URL, code folders and Terraform roots are preserved.
+The learning repository is now named `devops-sre-projects`. Existing code folders and Terraform roots are preserved.
 
 ```text
 README.md                         Short introduction and track links
@@ -67,7 +67,7 @@ Suggested profile pins:
 1. `NixOS` — my version-controlled declarative workstation, built on Sly-Harvey's configuration.
 2. `homelab` — management services, identity blueprints, access routing and recovery.
 3. `workstation-architecture` — the workstation and homelab design guide.
-4. `codex-k8s-projects` — the 131-project catalog and published lab records.
+4. `devops-sre-projects` — the 131-project catalog and published lab records.
 5. `devsecops-template` — complete platform learning path.
 6. `bastion` — software project.
 

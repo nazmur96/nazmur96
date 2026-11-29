@@ -6,6 +6,6 @@ When updating metadata, verify that the target is still public, owned by `nazmur
 
 Profile bio:
 
-> Junior Linux administrator growing into DevOps & platform engineering | AWS, Kubernetes, Terraform | Hands-on labs, secure delivery & developer tools
+> Linux administrator | Learning DevOps & SRE | NixOS, AWS, Kubernetes & Terraform | Declarative systems and hands-on labs
 
 For the future learning library and suggested pins, see the [structure plan](https://github.com/nazmur96/nazmur96/blob/master/docs/LEARNING-STRUCTURE.md).

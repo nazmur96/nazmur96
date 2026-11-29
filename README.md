@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/nazmur96/nazmur96/blob/master/REPOSITORIES.md"><strong>Explore my work</strong></a> ·
-  <a href="https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md">131-project catalog</a> ·
+  <a href="https://github.com/nazmur96/devops-sre-projects/blob/main/CATALOG.md">131-project catalog</a> ·
   <a href="https://github.com/nazmur96/devsecops-template">DevSecOps guide</a> ·
   <a href="https://www.linkedin.com/in/nazmur96/">LinkedIn</a> ·
   <a href="https://dev.to/nazmur96">Writing</a>
@@ -18,9 +18,9 @@ My work spans AWS infrastructure, Kubernetes, secure delivery, and tools that ma
 
 | If you're interested in… | Take a look at… |
 | :--- | :--- |
-| **My DevOps learning library** | [131-project catalog](https://github.com/nazmur96/codex-k8s-projects) — five tracks, direct links to published labs, and clear “Coming soon” entries. |
+| **My DevOps learning library** | [131-project catalog](https://github.com/nazmur96/devops-sre-projects) — five tracks, direct links to published labs, and clear “Coming soon” entries. |
 | **How I approach a complete platform** | [DevSecOps template](https://github.com/nazmur96/devsecops-template) — a phased EKS learning guide with decisions, security controls and proof drills. |
-| **Software I'm building** | [Bastion](https://github.com/nazmur96/bastion) — a DevOps workbench for project workspaces, infrastructure recipes, delivery and operations. |
+| **My DevOps workbench** | [Bastion](https://github.com/nazmur96/bastion) — a DevOps workbench for project workspaces, infrastructure recipes, delivery and operations. |
 
 ## Selected work
 
@@ -71,7 +71,7 @@ My **131-project DevOps / SRE catalog** is organised around five tracks:
 
 Each project has one learning objective and follows **Learn → Build → Prove**, with failure drills and cleanup. **3 lab write-ups are available, 1 is in progress, and 127 implementations are coming soon.** Existing labs now use the catalog's track-prefixed IDs.
 
-[**Browse the full catalog →**](https://github.com/nazmur96/codex-k8s-projects/blob/main/CATALOG.md) · [Full learning guide](https://github.com/nazmur96/codex-k8s-projects/blob/main/docs/PROJECT-GUIDE.md) · [Linux learning journal](https://github.com/nazmur96/devops-learning-journal) · [Authentication reference](https://github.com/nazmur96/devops-sre-authentication)
+[**Browse the full catalog →**](https://github.com/nazmur96/devops-sre-projects/blob/main/CATALOG.md) · [Full learning guide](https://github.com/nazmur96/devops-sre-projects/blob/main/docs/PROJECT-GUIDE.md) · [Linux learning journal](https://github.com/nazmur96/devops-learning-journal) · [Authentication reference](https://github.com/nazmur96/devops-sre-authentication)
 
 ## Tools I work with
 
