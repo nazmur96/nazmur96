@@ -13,5 +13,6 @@
   {"name":"scribe","description":"Turn video and podcast links into searchable text with a small self-hosted service.","topics":["transcription","self-hosted","developer-tools"]},
   {"name":"helpdesk-lite-lab-claude","description":"A minimal Python support-ticket CLI for practising Git branching, pull requests and GitHub Actions.","topics":["python","git","github-actions","hands-on-labs","learning-resources"]},
   {"name":"linux-production-server","description":"A Linux server learning project with k3s deployment practice.","topics":["linux","k3s","devops","learning-resources"]},
-  {"name":"url-shortener-platform","description":"A microservices URL shortener learning project using FastAPI, Docker, Kubernetes and Terraform.","topics":["fastapi","microservices","docker","kubernetes","terraform","learning-resources"]}
+  {"name":"url-shortener-platform","description":"A microservices URL shortener learning project using FastAPI, Docker, Kubernetes and Terraform.","topics":["fastapi","microservices","docker","kubernetes","terraform","learning-resources"]},
+  {"name":"NixOS","description":"My version-controlled declarative workstation: NixOS flakes, pinned dependencies, host modules and Home Manager. Based on Sly-Harvey/NixOS.","topics":["nixos","nix","nix-flakes","home-manager","declarative-configuration","infrastructure-as-code","dotfiles"]}
 ]

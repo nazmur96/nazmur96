@@ -44,9 +44,9 @@ My work spans AWS infrastructure, Kubernetes, secure delivery, and tools that ma
       <p><sub>MCP · Graphiti · FalkorDB · Docker</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/nazmur96/syndicate">Syndicate</a></h3>
-      <p>Cross-post repository Markdown to dev.to and LinkedIn, with a deliberate approval step before publication.</p>
-      <p><sub>Automation · GitHub Actions · Markdown</sub></p>
+      <h3><a href="https://github.com/nazmur96/NixOS">My Declarative Workstation</a></h3>
+      <p>My PC's configuration managed in Git: NixOS flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's NixOS configuration.</p>
+      <p><sub>NixOS · Infrastructure as Code · Reproducible environments</sub></p>
     </td>
   </tr>
 </table>

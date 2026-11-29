@@ -64,7 +64,7 @@ Suggested profile pins today:
 3. `devsecops-template` — complete platform learning path.
 4. `git-promotion-ladder` — delivery workflow and gates.
 5. `eks-https-tls-labs` — focused technical explanation.
-6. `agent-brain` — agent tooling.
+6. `NixOS` — my version-controlled declarative workstation, built on Sly-Harvey's configuration.
 
 When the full guide is published, give its index one of these six positions. Select that replacement based on the work you want visitors to see first.
 

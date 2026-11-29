@@ -43,7 +43,7 @@ These repositories are forks. Their original authors and upstream projects remai
 
 | Fork | Why it's here |
 | :--- | :--- |
-| [NixOS](https://github.com/nazmur96/NixOS) | Declarative workstation configuration, flakes and Home Manager. |
+| [NixOS](https://github.com/nazmur96/NixOS) | My version-controlled declarative workstation: flakes, pinned dependencies, host modules and Home Manager. Built on Sly-Harvey's configuration. |
 | [podinfo](https://github.com/nazmur96/podinfo) | A small application for platform and Kubernetes practice. |
 | [orca](https://github.com/nazmur96/orca) | Exploring development workflows with AI coding agents. |
 | [open-telemetry-project](https://github.com/nazmur96/open-telemetry-project) | Exploring a distributed application's telemetry. |
